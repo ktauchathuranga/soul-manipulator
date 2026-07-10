@@ -1,0 +1,11 @@
+"workshopitem"
+{
+	"appid"		"322330"
+	"contentfolder"		"/home/ktauchathuranga/.local/share/Steam/steamapps/common/Don't Starve Together/mods/Soul Manipulator"
+	"previewfile"		"/home/ktauchathuranga/.local/share/Steam/steamapps/common/Don't Starve Together/mods/Soul Manipulator/preview.png"
+	"visibility"		"0"
+	"title"		"Soul Manipulator"
+	"description"		"Quality-of-life keybinds for Wortox.\n\n[Z] — Soul Hop (Blink) at your current position for instant i-frames.\n[X] — Release a soul from your inventory for instant AoE healing.\n\nClient-side only. No server installation required."
+	"changenote"		"Initial release v1.0.0"
+	"publishedfileid"		"3761593579"
+}
